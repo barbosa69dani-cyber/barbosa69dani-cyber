@@ -1,4 +1,4 @@
-# barbosa69dani-gmail.com<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:7C3AED&height=220&section=header&text=Vibe%20Coder%20de%20Claude&fontSize=46&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
