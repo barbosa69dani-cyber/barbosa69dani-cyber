@@ -1,55 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:7C3AED&height=220&section=header&text=Vibe%20Coder%20de%20Claude&fontSize=46&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,50:DB2777,100:7C3AED&height=280&section=header&text=Vibe%20Coder%20de%20Claude&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Ideias%20transformadas%20em%20projetos&descSize=20&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D97757&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Sou+vibe+coder+de+Claude+%F0%9F%91%8B;Transformo+ideias+em+apps+conversando+com+IA;IA+%2B+criatividade+%2B+curiosidade"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Vibe_Coder-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
-<img src="https://img.shields.io/badge/Foco-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/Interesse-Ciberseguran%C3%A7a-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white"/>
-
-</div>
-
-## 🧠 Sobre mim
-
-~~~yaml
-quem_sou: Vibe coder de Claude
-como_crio: descrevo a ideia, testo, ajusto e melhoro
-curto: [IA, apps, sites, cibersegurança, design, vídeos]
-lema: "Se dá para imaginar, dá para tentar construir"
-~~~
-
-## ⚡ Meu jeito de criar
-
-💡 **Ideia** → 💬 **Conversa com o Claude** → 📱 **Teste no celular** → 🔧 **Ajustes** → 🚀 **Publicação**
-
-## 🚀 Projetos
-
-| Projeto | Sobre | Status |
-|---|---|---|
-| 🤖 **MaiTech** | App com IA local embutida, e seu site | Em evolução |
-| 🛡️ **Caminho Seguro** | Aprendizado de cibersegurança com prática e quiz | Em evolução |
-| 🌐 **Desenvolvedor de Sites** | Skill para o Claude criar sites com imagens próprias | Em evolução |
-
-## 🎯 Explorando agora
-
-- 🤖 IA rodando direto no aparelho
-- 🛡️ Ensino de cibersegurança de forma interativa
-- 🎬 Vídeos e animações para divulgar projetos
-- ⚙️ GitHub Actions para gerar APKs
-
-## 🛠️ Ferramentas
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,html,css,js,git,github,githubactions&perline=4"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=D97757&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+sou+vibe+coder+de+Claude;Descrevo+a+ideia;Testo%2C+ajusto+e+melhoro;Publico+o+resultado"/>
 
 <br><br>
 
-⭐ **Obrigado pela visita!** ⭐
+<img src="https://img.shields.io/badge/CLAUDE-Vibe_Coder-D97757?style=for-the-badge&logo=claude&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/ANDROID-Apps-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/CYBER-Seguran%C3%A7a-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0D1117"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:D97757&height=130&section=footer" width="100%"/>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:D97757,50:DB2777,100:7C3AED&height=3" width="100%"/>
+
+<h2 align="center">Sobre mim</h2>
+
+~~~ts
+const perfil = {
+  funcao: "Vibe coder de Claude",
+  metodo: ["descrever", "testar", "ajustar", "melhorar"],
+  interesses: ["IA", "apps", "sites", "cibersegurança", "design", "vídeos"],
+  lema: "Se dá para imaginar, dá para tentar construir",
+};
+~~~
+
+<h2 align="center">Fluxo de criação</h2>
+
+~~~mermaid
+flowchart LR
+    A([Ideia]) --> B([Claude]) --> C([Teste]) --> D{Aprovado?}
+    D -- Não --> B
+    D -- Sim --> E([Publicação])
+    classDef etapa fill:#161B22,stroke:#D97757,stroke-width:2px,color:#ffffff
+    class A,B,C,D,E etapa
+~~~
+
+<h2 align="center">Projetos</h2>
+
+<div align="center">
+
+| Projeto | Descrição | Status |
+|:---:|:---|:---:|
+| **MaiTech** | App com IA local embutida, e seu site | <img src="https://img.shields.io/badge/em_evolu%C3%A7%C3%A3o-D97757?style=flat-square"/> |
+| **Caminho Seguro** | Cibersegurança com atividades interativas e quiz | <img src="https://img.shields.io/badge/em_evolu%C3%A7%C3%A3o-DB2777?style=flat-square"/> |
+| **Desenvolvedor de Sites** | Skill para o Claude criar sites com imagens próprias | <img src="https://img.shields.io/badge/em_evolu%C3%A7%C3%A3o-7C3AED?style=flat-square"/> |
+
+</div>
+
+<h2 align="center">Ferramentas</h2>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,html,css,js,git,github,githubactions&perline=4&theme=dark"/>
+
+<br><br>
+
+<i>Obrigado pela visita.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:DB2777,100:D97757&height=160&section=footer" width="100%"/>
 
 </div>
